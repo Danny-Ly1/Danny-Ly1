@@ -1,7 +1,7 @@
 ## Hi, I'm Danny 👋
 **About Me:**  
 💼 Backend Developer | Aspiring Data Scientist | Aspiring DevOps Engineer  
-❤️ I love seeking what data can show to the world  
+❤️ I love exploring the potential possibilities data can have to the world  
 🎓 3rd Year University Student at the University of Queensland
 ## 🛠️ Tech Stack
 ### Languages
@@ -14,17 +14,16 @@
   <p align="left">
     <a href="https://github.com/UQcsse3200/2025-studio-3">
       <img width="278"
-        src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=UQcsse3200&repo=2025-studio-3&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+        src="https://github-readme-stats.vercel.app/api/pin/?username=UQcsse3200&repo=2025-studio-3&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
         alt="University Java Project">
     </a>
     <a href="https://github.com/mortezaprivate/podsquad">
       <img width="278"
-        src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=mortezaprivate&repo=podsquad&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+        src="https://github-readme-stats.vercel.app/api/pin/?username=mortezaprivate&repo=podsquad&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
         alt="PodSquad Project">
     </a>
     <a href="https://github.com/Danny-Ly1/Java-Interpreter">
-      <img width="278"
-        src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Danny-Ly1&repo=Java-Interpreter&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false"
+      <img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=Danny-Ly1&amp;repo=Java-Interpreter&amp;theme=react&amp;bg_color=1F222E&amp;title_color=F85D7F&amp;hide_border=true&amp;icon_color=F8D866&amp;show_icons=false"
         alt="Java Interpreter Project">
     </a>
   </p>
